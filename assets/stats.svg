@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="245" viewBox="0 0 400 245">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.t{fill:#70a5fd;font-size:18px;font-weight:600}.l{fill:#a9b1d6;font-size:14px}.v{fill:#bf91f3;font-size:14px;font-weight:700}.s{fill:#565f89;font-size:11px}</style>
+<rect width="400" height="245" rx="10" fill="#1a1b27"/>
+<text x="25" y="35" class="t">GitHub Stats</text>
+<text x="25" y="70" class="l">Contributions (last year)</text><text x="370" y="70" class="v" text-anchor="end">1,519</text>
+<text x="25" y="95" class="l">Commits</text><text x="370" y="95" class="v" text-anchor="end">1,518</text>
+<text x="25" y="120" class="l">Pull requests</text><text x="370" y="120" class="v" text-anchor="end">0</text>
+<text x="25" y="145" class="l">Code reviews</text><text x="370" y="145" class="v" text-anchor="end">0</text>
+<text x="25" y="170" class="l">Public repositories</text><text x="370" y="170" class="v" text-anchor="end">5</text>
+<text x="25" y="195" class="l">Stars earned</text><text x="370" y="195" class="v" text-anchor="end">0</text>
+<text x="25" y="220" class="l">Followers</text><text x="370" y="220" class="v" text-anchor="end">12</text>
+</svg>
