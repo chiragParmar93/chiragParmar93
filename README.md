@@ -86,16 +86,6 @@ I'm a full-stack engineer with **9+ years** of experience designing, building an
 
 ---
 
-## 📌 Featured repositories
-
-<p align="center">
-  <a href="https://github.com/chiragParmar93/orancan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=chiragParmar93&repo=orancan&theme=tokyonight&hide_border=true" alt="orancan"/></a>
-  <a href="https://github.com/chiragParmar93/eatfull"><img src="https://github-readme-stats.vercel.app/api/pin/?username=chiragParmar93&repo=eatfull&theme=tokyonight&hide_border=true" alt="eatfull"/></a>
-  <a href="https://github.com/chiragParmar93/job-application"><img src="https://github-readme-stats.vercel.app/api/pin/?username=chiragParmar93&repo=job-application&theme=tokyonight&hide_border=true" alt="job-application"/></a>
-</p>
-
----
-
 ## 📚 Currently learning
 
 - 🤖 Integrating AI / LLM features into web products
@@ -104,19 +94,11 @@ I'm a full-stack engineer with **9+ years** of experience designing, building an
 
 ---
 
-## 🏆 GitHub trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=chiragParmar93&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
-</p>
-
----
-
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chiragParmar93&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiragParmar93&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="200" src="./assets/stats.svg" alt="GitHub stats"/>
+  <img height="200" src="./assets/languages.svg" alt="Top languages"/>
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chiragParmar93&theme=tokyonight&hide_border=true" alt="Streak"/>
@@ -125,7 +107,7 @@ I'm a full-stack engineer with **9+ years** of experience designing, building an
 ## 📈 Contribution graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chiragParmar93&theme=tokyo-night&hide_border=true" alt="Activity graph"/>
+  <img width="100%" src="./assets/activity.svg" alt="Activity graph"/>
 </p>
 
 ---
