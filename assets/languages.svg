@@ -2,10 +2,10 @@
 <style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.t{fill:#70a5fd;font-size:18px;font-weight:600}.l{fill:#a9b1d6;font-size:14px}.v{fill:#bf91f3;font-size:14px;font-weight:700}.s{fill:#565f89;font-size:11px}</style>
 <rect width="400" height="167" rx="10" fill="#1a1b27"/>
 <text x="25" y="35" class="t">Top Languages</text>
-<clipPath id="c"><rect x="25" y="55" width="350" height="10" rx="5"/></clipPath><g clip-path="url(#c)"><rect x="25.0" y="55" width="161.1" height="10" fill="#4F5D95"/><rect x="186.1" y="55" width="94.1" height="10" fill="#e34c26"/><rect x="280.3" y="55" width="55.1" height="10" fill="#f7523f"/><rect x="335.4" y="55" width="35.4" height="10" fill="#f1e05a"/><rect x="370.8" y="55" width="4.1" height="10" fill="#663399"/><rect x="374.9" y="55" width="0.1" height="10" fill="#89e051"/></g>
-<circle cx="30" cy="88" r="5" fill="#4F5D95"/><text x="41" y="92" class="l">PHP <tspan class="s">46.0%</tspan></text>
-<circle cx="210" cy="88" r="5" fill="#e34c26"/><text x="221" y="92" class="l">HTML <tspan class="s">26.9%</tspan></text>
-<circle cx="30" cy="113" r="5" fill="#f7523f"/><text x="41" y="117" class="l">Blade <tspan class="s">15.8%</tspan></text>
+<clipPath id="c"><rect x="25" y="55" width="350" height="10" rx="5"/></clipPath><g clip-path="url(#c)"><rect x="25.0" y="55" width="160.8" height="10" fill="#4F5D95"/><rect x="185.8" y="55" width="94.7" height="10" fill="#e34c26"/><rect x="280.5" y="55" width="55.0" height="10" fill="#f7523f"/><rect x="335.5" y="55" width="35.3" height="10" fill="#f1e05a"/><rect x="370.8" y="55" width="4.1" height="10" fill="#663399"/><rect x="374.9" y="55" width="0.1" height="10" fill="#89e051"/></g>
+<circle cx="30" cy="88" r="5" fill="#4F5D95"/><text x="41" y="92" class="l">PHP <tspan class="s">45.9%</tspan></text>
+<circle cx="210" cy="88" r="5" fill="#e34c26"/><text x="221" y="92" class="l">HTML <tspan class="s">27.1%</tspan></text>
+<circle cx="30" cy="113" r="5" fill="#f7523f"/><text x="41" y="117" class="l">Blade <tspan class="s">15.7%</tspan></text>
 <circle cx="210" cy="113" r="5" fill="#f1e05a"/><text x="221" y="117" class="l">JavaScript <tspan class="s">10.1%</tspan></text>
 <circle cx="30" cy="138" r="5" fill="#663399"/><text x="41" y="142" class="l">CSS <tspan class="s">1.2%</tspan></text>
 <circle cx="210" cy="138" r="5" fill="#89e051"/><text x="221" y="142" class="l">Shell <tspan class="s">0.0%</tspan></text>
